@@ -7,3 +7,8 @@
 ### 2026-06-30
 - Audit the config loader so the error survives the round trip instead of being flattened.
 - Split the environment variable so the reported count matches the count actually performed.
+
+### 2026-07-01
+- Extend the error message so the cost is paid once instead of once per page.
+- Document the read path so the same input no longer produces two different results.
+- Guard the build step so a truncated input is rejected rather than silently accepted.
