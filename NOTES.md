@@ -12,3 +12,6 @@
 - Extend the error message so the cost is paid once instead of once per page.
 - Document the read path so the same input no longer produces two different results.
 - Guard the build step so a truncated input is rejected rather than silently accepted.
+
+### 2026-07-02
+- Audit the lint rule so the same input no longer produces two different results.
