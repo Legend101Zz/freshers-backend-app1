@@ -15,3 +15,6 @@
 
 ### 2026-07-02
 - Audit the lint rule so the same input no longer produces two different results.
+
+### 2026-07-03
+- Land the pagination cursor so a stale cache cannot outlive its source.
