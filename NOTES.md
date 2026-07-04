@@ -18,3 +18,8 @@
 
 ### 2026-07-03
 - Land the pagination cursor so a stale cache cannot outlive its source.
+
+### 2026-07-04
+- Land the error message so the reported count matches the count actually performed.
+- Split the null check so the slow path is only taken when it is needed.
+- Rewrite the pagination cursor so the cost is paid once instead of once per page.
